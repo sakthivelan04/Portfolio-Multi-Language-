@@ -1,0 +1,109 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-03 23:01+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: .\app1\views.py:7 .\templates\app1\index.html:40
+msgid "Welcome to My Portfolio"
+msgstr ""
+
+#: .\app1\views.py:8 .\templates\app1\index.html:41
+msgid ""
+"I am a passionate developer specializing in Django, frontend technologies, "
+"and building multilingual web applications."
+msgstr ""
+
+#: .\app1\views.py:10 .\templates\app1\index.html:46
+msgid "Personal Website"
+msgstr ""
+
+#: .\app1\views.py:11
+msgid "Spotify Clone"
+msgstr ""
+
+#: .\app1\views.py:12
+msgid "Text Translator App"
+msgstr ""
+
+#: .\app1\views.py:14 .\templates\app1\index.html:53
+msgid "Email me at"
+msgstr ""
+
+#: .\project\settings.py:118
+msgid "English"
+msgstr ""
+
+#: .\project\settings.py:119
+msgid "Hindi"
+msgstr ""
+
+#: .\project\settings.py:120
+msgid "Tamil"
+msgstr ""
+
+#: .\project\settings.py:121
+msgid "French"
+msgstr ""
+
+#: .\templates\app1\about.html:7 .\templates\app1\about.html:13
+msgid "About Me"
+msgstr ""
+
+#: .\templates\app1\about.html:29
+msgid ""
+"\n"
+"  I am a passionate developer building web applications with Django, "
+"Bootstrap, and modern frontend technologies.\n"
+"  "
+msgstr ""
+
+#: .\templates\app1\about.html:33 .\templates\app1\index.html:29
+msgid "Go"
+msgstr ""
+
+#: .\templates\app1\index.html:10
+msgid "Portfolio of a Django developer specializing in multilingual web apps."
+msgstr ""
+
+#: .\templates\app1\index.html:11
+msgid "My Portfolio"
+msgstr ""
+
+#: .\templates\app1\index.html:22 .\templates\app1\index.html:23
+msgid "Select Language"
+msgstr ""
+
+#: .\templates\app1\index.html:36
+msgid "Profile Picture"
+msgstr ""
+
+#: .\templates\app1\index.html:44
+msgid "Projects"
+msgstr ""
+
+#: .\templates\app1\index.html:47
+msgid "User-Registration"
+msgstr ""
+
+#: .\templates\app1\index.html:48
+msgid "Landing Page"
+msgstr ""
+
+#: .\templates\app1\index.html:52
+msgid "Contact"
+msgstr ""

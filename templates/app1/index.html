@@ -1,0 +1,59 @@
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="language" content="{{ LANGUAGE_CODE }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{% trans 'Portfolio of a Django developer specializing in multilingual web apps.' %}">
+  <title>{% trans "My Portfolio" %}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="{% static 'css/style.css' %}" rel="stylesheet">
+
+</head>
+<body class="bg-light">
+  <div class="container mt-5">
+    <div class="text-end mb-3">
+      <form action="{% url 'set_language' %}" method="post">
+        {% csrf_token %}
+        <input type="hidden" name="next" value="{{ request.path }}">
+        <label for="language-select" class="visually-hidden">{% trans "Select Language" %}</label>
+        <select name="language" id="language-select" onchange="this.form.submit()" class="form-select w-auto d-inline-block" aria-label="{% trans 'Select Language' %}">
+          {% get_available_languages as LANGUAGES %}
+          {% for code, name in LANGUAGES %}
+            <option value="{{ code }}" {% if code == LANGUAGE_CODE %}selected{% endif %}>{{ name }}</option>
+          {% endfor %}
+        </select>
+        <button type="submit" class="btn btn-sm btn-primary ms-2">{% trans "Go" %}</button>
+      </form>
+    </div>
+
+    <div class="card shadow p-4">
+      <div class="profile-img-container">
+        <img src="{% static 'images/s.jpeg' %}" 
+             alt="{% trans 'Profile Picture' %}" 
+             class="rounded-circle shadow-lg" 
+             style="width: 150px; height: 150px; object-fit: cover;">
+      </div>
+      <h1 class="text-center">{% trans "Welcome to My Portfolio" %}</h1>
+      <p class="mt-3">{% trans "I am a passionate developer specializing in Django, frontend technologies, and building multilingual web applications." %}</p>
+
+      <hr>
+      <h3>{% trans "Projects" %}</h3>
+      <ul>
+        <li><a href="https://sakthivelan04.github.io/Portfolio/" target="_blank">{% trans "Personal Website" %}</a></li>
+        <li><a href="https://github.com/sakthivelan04/User-Registration#-screenshots" target="_blank">{% trans "User-Registration" %}</a></li>
+        <li><a href="https://github.com/sakthivelan04/Landing" target="_blank">{% trans "Landing Page" %}</a></li>
+      </ul>
+
+      <hr>
+      <h3>{% trans "Contact" %}</h3>
+      <p>{% trans "Email me at" %} <a href="mailto:me@example.com">me@example.com</a></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
